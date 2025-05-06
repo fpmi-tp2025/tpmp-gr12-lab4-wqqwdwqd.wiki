@@ -12,6 +12,5 @@
 - [Спецификация проекта](project-specification)
 - [Дополнительная спецификация](additional-specification)
 - [Схема базы данных](database-schema)
-- [Презентация проекта](presentation)
 
 ---
